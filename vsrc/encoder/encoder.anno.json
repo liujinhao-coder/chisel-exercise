@@ -1,0 +1,36 @@
+[
+  {
+    "class":"firrtl.CustomDefaultRegisterEmission",
+    "useInitAsPreset":false,
+    "disableRandomization":true
+  },
+  {
+    "class":"firrtl.CustomDefaultMemoryEmission",
+    "initValue":{
+      
+    }
+  },
+  {
+    "class":"firrtl.EmitCircuitAnnotation",
+    "emitter":"firrtl.VerilogEmitter"
+  },
+  {
+    "class":"firrtl.transforms.BlackBoxTargetDirAnno",
+    "targetDir":"../vsrc/encoder"
+  },
+  {
+    "class":"firrtl.transforms.CombinationalPath",
+    "sink":"~encoder|encoder>io_out",
+    "sources":[
+      "~encoder|encoder>io_en",
+      "~encoder|encoder>io_inputs_7",
+      "~encoder|encoder>io_inputs_6",
+      "~encoder|encoder>io_inputs_5",
+      "~encoder|encoder>io_inputs_4",
+      "~encoder|encoder>io_inputs_3",
+      "~encoder|encoder>io_inputs_2",
+      "~encoder|encoder>io_inputs_1",
+      "~encoder|encoder>io_inputs_0"
+    ]
+  }
+]

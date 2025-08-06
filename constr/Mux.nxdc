@@ -1,0 +1,7 @@
+top=Mux
+io_inputs_0 (SW9,SW8)
+io_inputs_1 (SW7,SW6)
+io_inputs_2 (SW5,SW4)
+io_inputs_3 (SW3,SW2)
+io_sel (SW1, SW0)
+io_out (LD1, LD0)

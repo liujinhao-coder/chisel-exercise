@@ -1,0 +1,32 @@
+[
+  {
+    "class":"firrtl.CustomDefaultRegisterEmission",
+    "useInitAsPreset":false,
+    "disableRandomization":true
+  },
+  {
+    "class":"firrtl.CustomDefaultMemoryEmission",
+    "initValue":{
+      
+    }
+  },
+  {
+    "class":"firrtl.EmitCircuitAnnotation",
+    "emitter":"firrtl.VerilogEmitter"
+  },
+  {
+    "class":"firrtl.transforms.BlackBoxTargetDirAnno",
+    "targetDir":"../vsrc/Mux"
+  },
+  {
+    "class":"firrtl.transforms.CombinationalPath",
+    "sink":"~Mux|Mux>io_out",
+    "sources":[
+      "~Mux|Mux>io_inputs_3",
+      "~Mux|Mux>io_sel",
+      "~Mux|Mux>io_inputs_2",
+      "~Mux|Mux>io_inputs_1",
+      "~Mux|Mux>io_inputs_0"
+    ]
+  }
+]

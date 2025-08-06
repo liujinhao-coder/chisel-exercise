@@ -1,0 +1,11 @@
+top=encoder
+io_inputs_0 SW0
+io_inputs_1 SW1
+io_inputs_2 SW2
+io_inputs_3 SW3
+io_inputs_4 SW4
+io_inputs_5 SW5
+io_inputs_6 SW6
+io_inputs_7 SW7
+io_en SW8
+io_out (LD2, LD1, LD0)

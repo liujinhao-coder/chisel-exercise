@@ -1,0 +1,9 @@
+top=alu
+
+io_op (SW2, SW1,SW0)
+io_A (SW6, SW5, SW4, SW3)
+io_B  (SW10, SW9, SW8, SW7)
+io_out (LD3, LD2 ,LD1 ,LD0)
+io_zero LD4
+io_overflow LD5
+io_carry LD6
